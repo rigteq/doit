@@ -5,7 +5,7 @@ export default function ContactPage() {
   return (
     <PageLayout>
       <div className="max-w-7xl mx-auto px-6 lg:px-12 py-20">
-        <h1 className="font-serif-elegant text-4xl md:text-5xl font-bold mb-12 text-center text-white">Contact <span className="text-[#D32F2F]">Us</span></h1>
+        <h1 className="font-serif-elegant text-4xl md:text-5xl font-bold mb-12 text-center text-white">Contact <span className="text-[#FFB300]">Us</span></h1>
         
         <div className="max-w-4xl mx-auto bg-[#12182b] border border-gray-800 rounded-lg p-8 md:p-12 shadow-2xl flex flex-col md:flex-row gap-12">
           

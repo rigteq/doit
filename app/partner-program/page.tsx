@@ -4,7 +4,7 @@ export default function PartnerProgramPage() {
   return (
     <PageLayout>
       <div className="max-w-7xl mx-auto px-6 lg:px-12 py-20">
-        <h1 className="font-serif-elegant text-4xl md:text-5xl font-bold mb-8 text-[#FFB300]">DOiT Partner Program</h1>
+        <h1 className="font-serif-elegant text-4xl md:text-5xl font-bold mb-12 text-center text-white">DOiT <span className="text-[#FFB300]">Partner Program</span></h1>
         <div className="bg-[#12182b] border border-gray-800 rounded-lg p-8 md:p-12 shadow-2xl">
           <h2 className="text-2xl font-semibold mb-6 text-white">Join India's Premium Commercial Fleet</h2>
           <p className="text-gray-300 text-lg leading-relaxed mb-8">

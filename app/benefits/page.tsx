@@ -5,7 +5,7 @@ export default function BenefitsPage() {
   return (
     <PageLayout>
       <div className="max-w-7xl mx-auto px-6 lg:px-12 py-20">
-        <h1 className="font-serif-elegant text-4xl md:text-5xl font-bold mb-12 text-center text-white">Partner <span className="text-[#D32F2F]">Benefits</span></h1>
+        <h1 className="font-serif-elegant text-4xl md:text-5xl font-bold mb-12 text-center text-white">Partner <span className="text-[#FFB300]">Benefits</span></h1>
         
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-10">
           <div className="bg-[#12182b] border border-gray-800 p-8 rounded-lg hover:border-[#D32F2F] transition-colors group">
