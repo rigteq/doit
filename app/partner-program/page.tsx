@@ -25,7 +25,7 @@ export default function PartnerProgramPage() {
               <ul className="space-y-3 text-gray-300">
                 <li className="flex gap-2">• Valid Commercial Driving License (TR)</li>
                 <li className="flex gap-2">• Vehicle must be registered as a commercial taxi (Yellow Plate)</li>
-                <li className="flex gap-2">• Vehicle age should not exceed 4 years</li>
+                <li className="flex gap-2">• Vehicle age should not exceed 3 years</li>
               </ul>
             </div>
           </div>

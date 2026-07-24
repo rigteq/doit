@@ -1,4 +1,5 @@
 import PageLayout from '@/components/PageLayout';
+import Image from 'next/image';
 
 export default function OurFleetPage() {
   return (
@@ -13,12 +14,14 @@ export default function OurFleetPage() {
           {/* Innova Crysta Section */}
           <div className="flex flex-col md:flex-row items-center gap-10 bg-[#12182b] border border-gray-800 rounded-lg p-8 shadow-2xl">
             <div className="w-full md:w-1/2">
-              <div className="aspect-video bg-gray-800 rounded flex items-center justify-center overflow-hidden">
-                {/* Fallback styling for image container since we don't have individual car images yet */}
-                <div className="text-center p-6">
-                  <h3 className="text-[#FFB300] font-serif-elegant text-3xl font-bold mb-2">Toyota</h3>
-                  <p className="text-white text-4xl font-bold">Innova Crysta</p>
-                </div>
+              <div className="aspect-video bg-gray-800 rounded flex items-center justify-center overflow-hidden relative group">
+                <Image 
+                  src="/Hero.png" 
+                  alt="Toyota Innova Crysta" 
+                  fill 
+                  className="object-cover transition-transform duration-700 group-hover:scale-105"
+                  sizes="(max-width: 768px) 100vw, 50vw"
+                />
               </div>
             </div>
             <div className="w-full md:w-1/2">
@@ -37,11 +40,14 @@ export default function OurFleetPage() {
           {/* MG Windsor EV Section */}
           <div className="flex flex-col md:flex-row-reverse items-center gap-10 bg-[#12182b] border border-gray-800 rounded-lg p-8 shadow-2xl">
             <div className="w-full md:w-1/2">
-              <div className="aspect-video bg-gray-800 rounded flex items-center justify-center overflow-hidden">
-                 <div className="text-center p-6">
-                  <h3 className="text-[#FFB300] font-serif-elegant text-3xl font-bold mb-2">MG</h3>
-                  <p className="text-white text-4xl font-bold">Windsor EV</p>
-                </div>
+              <div className="aspect-video bg-gray-800 rounded flex items-center justify-center overflow-hidden relative group">
+                <Image 
+                  src="/Hero2.png" 
+                  alt="MG Windsor EV" 
+                  fill 
+                  className="object-cover transition-transform duration-700 group-hover:scale-105"
+                  sizes="(max-width: 768px) 100vw, 50vw"
+                />
               </div>
             </div>
             <div className="w-full md:w-1/2">
